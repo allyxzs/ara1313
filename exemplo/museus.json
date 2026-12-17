@@ -1,0 +1,70 @@
+{
+  "museums": [
+    {
+      "name": "Casa das Marés",
+      "city": "Porto Azul",
+      "themes": [
+        "sea",
+        "craft",
+        "photography"
+      ],
+      "founded": 1912,
+      "collection": 42000
+    },
+    {
+      "name": "Museu do Trilho",
+      "city": "Serra Alta",
+      "themes": [
+        "rail",
+        "photography",
+        "industry"
+      ],
+      "founded": 1935,
+      "collection": 18000
+    },
+    {
+      "name": "Oficina da Memória",
+      "city": "Porto Azul",
+      "themes": [
+        "craft",
+        "oral-history",
+        "industry"
+      ],
+      "founded": 1928,
+      "collection": 9500
+    },
+    {
+      "name": "Jardim de Pedra",
+      "city": "Vale Seco",
+      "themes": [
+        "geology",
+        "sea",
+        "botany"
+      ],
+      "founded": 1897,
+      "collection": 61000
+    },
+    {
+      "name": "Arquivo do Vento",
+      "city": "Serra Alta",
+      "themes": [
+        "aviation",
+        "photography",
+        "maps"
+      ],
+      "founded": 1951,
+      "collection": 7300
+    },
+    {
+      "name": "Casa do Farol",
+      "city": "Porto Azul",
+      "themes": [
+        "sea",
+        "maps",
+        "oral-history"
+      ],
+      "founded": 1905,
+      "collection": 26000
+    }
+  ]
+}
