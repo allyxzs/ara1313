@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-label="Museums per theme">
+<rect width="720" height="430" rx="24" fill="#0a1206"/>
+<text x="24" y="42" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="800">ARA 1313 · Museums per theme (demo)</text>
+<text x="24" y="86" fill="#d9f99d" font-family="sans-serif" font-size="15">photography</text><rect x="190" y="70" width="420" height="20" rx="10" fill="#a3e635"/><text x="622" y="86" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">3</text>
+<text x="24" y="120" fill="#d9f99d" font-family="sans-serif" font-size="15">sea</text><rect x="190" y="104" width="420" height="20" rx="10" fill="#a3e635"/><text x="622" y="120" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">3</text>
+<text x="24" y="154" fill="#d9f99d" font-family="sans-serif" font-size="15">craft</text><rect x="190" y="138" width="280" height="20" rx="10" fill="#a3e635"/><text x="482" y="154" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">2</text>
+<text x="24" y="188" fill="#d9f99d" font-family="sans-serif" font-size="15">industry</text><rect x="190" y="172" width="280" height="20" rx="10" fill="#a3e635"/><text x="482" y="188" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">2</text>
+<text x="24" y="222" fill="#d9f99d" font-family="sans-serif" font-size="15">maps</text><rect x="190" y="206" width="280" height="20" rx="10" fill="#a3e635"/><text x="482" y="222" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">2</text>
+<text x="24" y="256" fill="#d9f99d" font-family="sans-serif" font-size="15">oral-history</text><rect x="190" y="240" width="280" height="20" rx="10" fill="#a3e635"/><text x="482" y="256" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">2</text>
+<text x="24" y="290" fill="#d9f99d" font-family="sans-serif" font-size="15">aviation</text><rect x="190" y="274" width="140" height="20" rx="10" fill="#a3e635"/><text x="342" y="290" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">1</text>
+<text x="24" y="324" fill="#d9f99d" font-family="sans-serif" font-size="15">botany</text><rect x="190" y="308" width="140" height="20" rx="10" fill="#a3e635"/><text x="342" y="324" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">1</text>
+<text x="24" y="358" fill="#d9f99d" font-family="sans-serif" font-size="15">geology</text><rect x="190" y="342" width="140" height="20" rx="10" fill="#a3e635"/><text x="342" y="358" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">1</text>
+<text x="24" y="392" fill="#d9f99d" font-family="sans-serif" font-size="15">rail</text><rect x="190" y="376" width="140" height="20" rx="10" fill="#a3e635"/><text x="342" y="392" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="700">1</text>
+</svg>
